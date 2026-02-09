@@ -4,5 +4,5 @@
 
 あなたの名前を入力して、診断するボタンをおしてください。
 
-[こちらから遊べます]
-(https://namiki3.github.io/assessment/assessment.html)
+
+[こちらから遊べます](https://namiki3.github.io/assessment/assessment.html)
